@@ -1,0 +1,25 @@
+Warehouse robot verification
+December 16, 2026 | Ubuntu 24.04 LTS | ROS 2 Jazzy | Gazebo Harmonic
+
+The package built successfully in a separate workspace.
+All 17 component tests passed (A* 6/6, scheduler 7/7, replanning 4/4).
+The integrated demonstration completed deliveries in order B, C, A.
+
+All ten formal trials reproduced the expected outcomes. The baseline
+completed 3 of 5 deliveries and timed out in the persistent and detour
+scenarios. The proposed strategy completed 5 of 5. Monitoring passed
+in all ten trials with zero detected obstacle collisions.
+
+All five additional checks passed.
+- The monitor grouped the intentional forklift contact into one event.
+- Beyond-goal detection registered the obstacle in 103 of 103 inspected
+  scans with zero blocked scans, waits, replans or detected collisions.
+- Persistent blockage triggered one backup and one replan after 5 s.
+- With both exits blocked, the robot held its load for 5 s in SAFE_HOLD.
+- The moving forklift completed 70 motion updates. The robot confirmed
+  clearance with three scans and delivered to C without replanning.
+
+These checks verify reproducibility. The report retains the original
+experimental measurements. The public copy changes documentation and
+the maintainer email only. Runtime code and simulation files match
+the tested package.
