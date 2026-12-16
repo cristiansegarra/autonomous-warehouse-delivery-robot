@@ -1,0 +1,30 @@
+{
+  "monitored_topics": 8,
+  "received_messages": 1361,
+  "contact_records": 2722,
+  "ignored_records": 0,
+  "collision_events": 1,
+  "simulation_time": 39.374,
+  "monitor_errors": [],
+  "events": [
+    {
+      "id": 1,
+      "obstacle": "forklift_2",
+      "start": 34.968,
+      "end": 37.688,
+      "records": 2722,
+      "max_depth": 0.058633610014511006,
+      "collision_pairs": [
+        [
+          "delivery_robot::base_link::collision",
+          "forklift_2::forklift_body::body_collision"
+        ],
+        [
+          "delivery_robot::front_caster::collision",
+          "forklift_2::forklift_body::body_collision"
+        ]
+      ],
+      "duration": 2.719999999999999
+    }
+  ]
+}

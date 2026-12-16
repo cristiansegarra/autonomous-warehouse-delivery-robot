@@ -1,0 +1,52 @@
+{
+  "scenario": "persistent",
+  "strategy": "baseline",
+  "station": "B",
+  "mission_limit_s": 90.0,
+  "initial_wait_threshold_s": 5.0,
+  "outcome": "mission_timeout",
+  "delivery_success": false,
+  "controller_error": "Mission time limit exceeded",
+  "evaluation_error": null,
+  "monitoring_pass": true,
+  "mission_sim_s": 90.59,
+  "wait_s": 75.80799999999999,
+  "wait_count": 1,
+  "max_estimated_wait_displacement_m": 0.009999999999999787,
+  "recovery_backups": 0,
+  "replans": 0,
+  "original_planned_m": 8.25,
+  "revised_planned_m": 8.25,
+  "estimated_pickup_error_m": 0.0421309152507609,
+  "estimated_delivery_error_m": null,
+  "actual_final_distance_to_station_m": 3.9231525139261407,
+  "final_ground_truth_xyz_rpy": [
+    -0.002255,
+    2.70425,
+    5.8e-05,
+    -0.0,
+    0.03588,
+    1.57546
+  ],
+  "final_corrected_pose": [
+    0.0003909350099373708,
+    2.71250082924594,
+    1.575460547225369
+  ],
+  "final_state": "FAILED",
+  "loaded": true,
+  "payload_state": "attached",
+  "accepted_scans": 303,
+  "rejected_scans": 0,
+  "contact_monitor": {
+    "monitored_topics": 8,
+    "received_messages": 0,
+    "contact_records": 0,
+    "ignored_records": 0,
+    "collision_events": 0,
+    "simulation_time": 132.474,
+    "monitor_errors": [],
+    "events": []
+  },
+  "aisle_rule_independent_audit": "not yet performed"
+}

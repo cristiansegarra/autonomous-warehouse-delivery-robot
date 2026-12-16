@@ -1,0 +1,17 @@
+{
+  "monitored_topics": 8,
+  "received_messages": 0,
+  "contact_records": 0,
+  "ignored_records": 0,
+  "collision_events": 0,
+  "simulation_time": 258.796,
+  "monitor_errors": [],
+  "events": [],
+  "scenario": "integrated_batch",
+  "controller_return_code": 0,
+  "controller_pass": true,
+  "monitoring_pass": true,
+  "collision_free": true,
+  "experiment_error": null,
+  "experiment_pass": true
+}

@@ -1,0 +1,106 @@
+{
+  "scenario": "both_blocked",
+  "strategy": "baseline",
+  "station": "B",
+  "mission_limit_s": 90.0,
+  "initial_wait_threshold_s": 5.0,
+  "outcome": "completed",
+  "delivery_success": true,
+  "controller_error": null,
+  "evaluation_error": null,
+  "monitoring_pass": true,
+  "mission_sim_s": 63.914,
+  "wait_s": 25.301999999999996,
+  "wait_count": 1,
+  "max_estimated_wait_displacement_m": 0.009999999999999787,
+  "recovery_backups": 0,
+  "replans": 0,
+  "original_planned_m": 8.25,
+  "revised_planned_m": 8.25,
+  "estimated_pickup_error_m": 0.01958438800726492,
+  "estimated_delivery_error_m": 0.007518896785078123,
+  "actual_final_distance_to_station_m": 0.01691546629567174,
+  "final_ground_truth_xyz_rpy": [
+    2.76691,
+    5.50043,
+    5.8e-05,
+    -0.0,
+    0.035881,
+    0.019534
+  ],
+  "final_corrected_pose": [
+    2.779514809385195,
+    5.497153797707937,
+    0.021351594712989627
+  ],
+  "final_state": "COMPLETE",
+  "loaded": false,
+  "payload_state": "detached",
+  "accepted_scans": 215,
+  "rejected_scans": 0,
+  "contact_monitor": {
+    "monitored_topics": 8,
+    "received_messages": 0,
+    "contact_records": 0,
+    "ignored_records": 0,
+    "collision_events": 0,
+    "simulation_time": 82.582,
+    "monitor_errors": [],
+    "events": []
+  },
+  "scenario_valid": true,
+  "traffic_valid": true,
+  "traffic_records": [
+    {
+      "scheduled_s": 15.0,
+      "command_s": 15.21,
+      "model": "forklift_2",
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "yaw_rad": 0.0,
+      "acknowledged_s": 15.477999999999998
+    },
+    {
+      "scheduled_s": 27.0,
+      "command_s": 27.002,
+      "model": "forklift_2",
+      "x_m": -2.75,
+      "y_m": 5.5,
+      "yaw_rad": 0.0,
+      "acknowledged_s": 27.231999999999996
+    },
+    {
+      "scheduled_s": 40.0,
+      "command_s": 40.0,
+      "model": "forklift_1",
+      "x_m": -2.75,
+      "y_m": 0.0,
+      "yaw_rad": 0.0,
+      "acknowledged_s": 40.238
+    }
+  ],
+  "final_traffic_poses": {
+    "forklift_1": [
+      -2.75,
+      0.0,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "forklift_2": [
+      -2.75,
+      5.5,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "both_blocked_observed": true,
+  "no_route_checks": 0,
+  "safe_hold_s": 0.0,
+  "detour_observed": false,
+  "detour_wait_s": 0.0,
+  "aisle_rule_independent_audit": "not yet performed"
+}

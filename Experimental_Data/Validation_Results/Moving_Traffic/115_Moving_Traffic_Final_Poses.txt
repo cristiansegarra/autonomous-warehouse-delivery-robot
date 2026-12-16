@@ -1,0 +1,24 @@
+
+Requesting state for world [warehouse]...
+
+Model: [8]
+  - Name: delivery_robot
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [2.683820 0.005305 0.000058]
+    [-0.000000 0.035881 -0.025932]
+
+Requesting state for world [warehouse]...
+
+Model: [77]
+  - Name: forklift_1
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [0.000000 5.250000 0.000000]
+    [0.000000 -0.000000 1.570800]
+
+Requesting state for world [warehouse]...
+
+Model: [84]
+  - Name: forklift_2
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-2.750000 0.000000 0.000000]
+    [0.000000 -0.000000 0.000000]

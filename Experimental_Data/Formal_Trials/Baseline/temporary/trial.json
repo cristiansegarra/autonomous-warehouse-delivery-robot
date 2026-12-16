@@ -1,0 +1,71 @@
+{
+  "scenario": "temporary",
+  "strategy": "baseline",
+  "station": "C",
+  "mission_limit_s": 90.0,
+  "initial_wait_threshold_s": 5.0,
+  "outcome": "completed",
+  "delivery_success": true,
+  "scenario_valid": true,
+  "controller_error": null,
+  "evaluation_error": null,
+  "monitoring_pass": true,
+  "mission_sim_s": 42.016000000000005,
+  "wait_s": 1.2539999999999996,
+  "wait_count": 1,
+  "max_estimated_wait_displacement_m": 2.2551405187698492e-17,
+  "recovery_backups": 0,
+  "replans": 0,
+  "original_planned_m": 8.25,
+  "revised_planned_m": 8.25,
+  "estimated_pickup_error_m": 0.01607128244740382,
+  "estimated_delivery_error_m": 0.02622164080958653,
+  "actual_final_distance_to_station_m": 0.014192925174184693,
+  "final_ground_truth_xyz_rpy": [
+    2.76413,
+    0.001335,
+    5.8e-05,
+    -0.0,
+    0.035883,
+    0.010405
+  ],
+  "final_corrected_pose": [
+    2.7716481713540073,
+    -0.004235990979968261,
+    0.011014256224676635
+  ],
+  "final_state": "COMPLETE",
+  "loaded": false,
+  "payload_state": "detached",
+  "accepted_scans": 141,
+  "rejected_scans": 0,
+  "contact_monitor": {
+    "monitored_topics": 8,
+    "received_messages": 0,
+    "contact_records": 0,
+    "ignored_records": 0,
+    "collision_events": 0,
+    "simulation_time": 60.062,
+    "monitor_errors": [],
+    "events": []
+  },
+  "traffic_updates": 1,
+  "traffic_protocol": "single_scheduled_relocation_t1s",
+  "final_forklift_1_ground_truth_xyz_rpy": [
+    0.0,
+    4.5,
+    0.0,
+    0.0,
+    -0.0,
+    1.5708
+  ],
+  "traffic_records": [
+    {
+      "command_time_s": 1.0000000000000018,
+      "time_s": 1.2440000000000015,
+      "x_m": 0.0,
+      "y_m": 4.5
+    }
+  ],
+  "aisle_rule_independent_audit": "not yet performed"
+}

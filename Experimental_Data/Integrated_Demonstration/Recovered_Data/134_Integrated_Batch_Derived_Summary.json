@@ -1,0 +1,27 @@
+{
+  "batch_sim_s": 210.06,
+  "completed_jobs": 3,
+  "failed_jobs": 0,
+  "execution_order": [
+    "B",
+    "C",
+    "A"
+  ],
+  "total_job_execution_s": 163.97000000000003,
+  "total_return_s": 45.92,
+  "total_queue_wait_s": 250.67000000000002,
+  "mean_queue_wait_s": 83.55666666666667,
+  "mean_execution_s": 54.65666666666667,
+  "mean_turnaround_s": 138.21333333333334,
+  "total_obstacle_wait_s": 10.616,
+  "total_wait_activations": 2,
+  "total_replans": 1,
+  "total_recovery_backups": 1,
+  "original_planned_delivery_m": 27.5,
+  "revised_planned_delivery_m": 33.0,
+  "mean_estimated_delivery_error_m": 0.05320438820299163,
+  "traffic_updates": 55,
+  "accepted_scans": 701,
+  "rejected_scans": 0,
+  "detected_collision_events": 0
+}

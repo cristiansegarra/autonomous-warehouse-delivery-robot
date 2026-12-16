@@ -1,0 +1,294 @@
+[MONITOR] Subscribed: /evaluation/contacts/north_wall
+[MONITOR] Subscribed: /evaluation/contacts/south_wall
+[MONITOR] Subscribed: /evaluation/contacts/east_wall
+[MONITOR] Subscribed: /evaluation/contacts/west_wall
+[MONITOR] Subscribed: /evaluation/contacts/rack_1
+[MONITOR] Subscribed: /evaluation/contacts/rack_2
+[MONITOR] Subscribed: /evaluation/contacts/forklift_1
+[MONITOR] Subscribed: /evaluation/contacts/forklift_2
+[SETUP] forklift_2 attempt 1: data: true 
+[SETUP] Verified forklift_2: (-2.750, 5.500), yaw=0.000
+[SETUP] forklift_1 attempt 1: data: true 
+[SETUP] Verified forklift_1: (0.000, 4.500), yaw=1.571
+[TRIAL] detour | proposed | station B | limit 90 s
+[LOCALIZATION] Map: (0.010, -0.000) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.020 s
+
+[FSM] IDLE | Mission time: 0.00 s | Loaded: False
+Delivery request: Station B
+Preferred pickup route: [(0.0, 0.0), (0.0, 2.75)]
+Preferred delivery route: [(0.0, 2.75), (0.0, 5.5), (2.75, 5.5)]
+Original planned distance: 8.25 m
+
+[FSM] NAVIGATE_TO_PICKUP | Mission time: 0.00 s | Loaded: False
+[BLOCKAGE] Synchronized scan | Obstacle: 4.096 m | Goal: 2.750 m | Blocked: False
+Position: (0.010, -0.000) | Remaining: 2.750 m
+Position: (0.000, -0.000) | Remaining: 2.750 m
+Position: (-0.000, 0.010) | Remaining: 2.740 m
+[LOCALIZATION] Map: (-0.000, 0.020) | Odom offset: 0.020 m | Residual: 0.005 m | Runtime: 0.020 s
+[BLOCKAGE] Synchronized scan | Obstacle: 4.078 m | Goal: 2.730 m | Blocked: False
+Alignment complete
+Position: (-0.003, 0.038) | Remaining: 2.712 m
+Position: (-0.018, 0.395) | Remaining: 2.355 m
+[BLOCKAGE] Synchronized scan | Obstacle: 3.595 m | Goal: 2.250 m | Blocked: False
+[LOCALIZATION] Map: (-0.011, 0.650) | Odom offset: 0.010 m | Residual: 0.005 m | Runtime: 0.020 s
+Position: (-0.008, 0.765) | Remaining: 1.985 m
+Position: (-0.008, 1.132) | Remaining: 1.618 m
+[BLOCKAGE] Synchronized scan | Obstacle: 2.879 m | Goal: 1.530 m | Blocked: False
+Position: (-0.004, 1.482) | Remaining: 1.268 m
+[LOCALIZATION] Map: (-0.004, 1.500) | Odom offset: 0.020 m | Residual: 0.006 m | Runtime: 0.018 s
+Position: (-0.011, 1.814) | Remaining: 0.936 m
+[BLOCKAGE] Synchronized scan | Obstacle: 2.169 m | Goal: 0.831 m | Blocked: False
+Position: (-0.007, 2.164) | Remaining: 0.586 m
+[LOCALIZATION] Map: (-0.005, 2.339) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.018 s
+Position: (-0.004, 2.532) | Remaining: 0.218 m
+[BLOCKAGE] Synchronized scan | Obstacle: 1.482 m | Goal: 0.134 m | Blocked: False
+
+[FSM] LOAD | Mission time: 10.86 s | Loaded: False
+[LOCALIZATION] Map: (-0.001, 2.751) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.017 s
+[PAYLOAD] Creating physical load
+[PAYLOAD] Gazebo reports: attached
+[GAZEBO] create: accepted
+[PAYLOAD] Attachment confirmed
+Physical loading complete
+[LOCALIZATION] Map: (-0.001, 2.751) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.016 s
+
+[FSM] WAIT | Mission time: 13.96 s | Loaded: True
+[WAIT] 0.06 s | Blocked: True | Clear scans: 0/3
+[LOCALIZATION] Map: (-0.001, 2.751) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.018 s
+[LOCALIZATION] Map: (-0.001, 2.751) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.018 s
+[RECOVERY] South exit confirmed clear; checking alternative
+[MAP] Detected obstacle surface: y = 4.093 m
+[MAP] Closed aisle segments: [(4.042895802217769, 5.5)]
+[RECOVERY] Feasible alternative: [(0.0, 2.75), (0.0, 0.0), (2.75, 0.0), (2.75, 5.5)]
+
+[FSM] BACKUP | Mission time: 19.12 s | Loaded: True
+Position: (-0.001, 2.751) | Remaining: 2.751 m | Heading: 88.80 deg
+Position: (-0.003, 2.547) | Remaining: 2.547 m | Heading: 89.96 deg
+Position: (-0.002, 2.335) | Remaining: 2.335 m | Heading: 90.30 deg
+[LOCALIZATION] Map: (-0.002, 2.272) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (-0.001, 2.110) | Remaining: 2.110 m | Heading: 90.24 deg
+Position: (-0.000, 1.860) | Remaining: 1.860 m | Heading: 90.09 deg
+[LOCALIZATION] Map: (-0.000, 1.672) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.020 s
+[TRAFFIC] Event 1: forklift_2 -> (2.75, 3.5) at 24.032 s
+Position: (-0.000, 1.610) | Remaining: 1.610 m | Heading: 90.03 deg
+[TRAFFIC] Acknowledged event 1 at 24.272 s
+Position: (-0.000, 1.397) | Remaining: 1.397 m | Heading: 90.02 deg
+Position: (-0.000, 1.135) | Remaining: 1.135 m | Heading: 90.01 deg
+[LOCALIZATION] Map: (-0.000, 1.072) | Odom offset: 0.022 m | Residual: 0.006 m | Runtime: 0.022 s
+Position: (-0.000, 0.885) | Remaining: 0.885 m | Heading: 90.00 deg
+Position: (-0.000, 0.635) | Remaining: 0.635 m | Heading: 89.50 deg
+[LOCALIZATION] Map: (0.008, 0.472) | Odom offset: 0.020 m | Residual: 0.005 m | Runtime: 0.022 s
+Position: (0.008, 0.397) | Remaining: 0.397 m | Heading: 90.04 deg
+Position: (0.006, 0.135) | Remaining: 0.135 m | Heading: 88.64 deg
+
+[FSM] REPLAN | Mission time: 30.87 s | Loaded: True
+[REPLAN] Alternative route: [(0.0, 0.0), (2.75, 0.0), (2.75, 5.5)]
+[REPLAN] Revised mission distance: 13.75 m
+
+[FSM] NAVIGATE_TO_STATION | Mission time: 30.87 s | Loaded: True
+
+[FSM] NAVIGATE_TO_STATION | Mission time: 30.87 s | Loaded: True
+Delivery waypoint: (2.75, 0.0)
+Position: (-0.006, -0.000) | Remaining: 2.756 m
+[LOCALIZATION] Map: (-0.006, -0.014) | Odom offset: 0.010 m | Residual: 0.005 m | Runtime: 0.021 s
+Position: (-0.006, -0.014) | Remaining: 2.756 m
+Position: (0.014, -0.004) | Remaining: 2.736 m
+Alignment complete
+[LOCALIZATION] Map: (0.024, -0.004) | Odom offset: 0.022 m | Residual: 0.005 m | Runtime: 0.018 s
+Position: (0.035, -0.006) | Remaining: 2.715 m
+Position: (0.363, -0.037) | Remaining: 2.388 m
+Position: (0.712, -0.018) | Remaining: 2.038 m
+[LOCALIZATION] Map: (0.747, -0.017) | Odom offset: 0.011 m | Residual: 0.004 m | Runtime: 0.021 s
+Position: (1.062, -0.016) | Remaining: 1.688 m
+Position: (1.412, -0.014) | Remaining: 1.338 m
+[LOCALIZATION] Map: (1.587, -0.012) | Odom offset: 0.011 m | Residual: 0.005 m | Runtime: 0.020 s
+Position: (1.779, -0.010) | Remaining: 0.971 m
+Position: (2.112, -0.006) | Remaining: 0.638 m
+[LOCALIZATION] Map: (2.427, -0.003) | Odom offset: 0.011 m | Residual: 0.004 m | Runtime: 0.020 s
+Position: (2.462, -0.003) | Remaining: 0.288 m
+
+[FSM] WAIT | Mission time: 42.09 s | Loaded: True
+[DETOUR] New obstruction in east lane; waiting at cross aisle
+[WAIT] 0.00 s | Blocked: True | Clear scans: 0/3
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.005 m | Runtime: 0.019 s
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.005 m | Runtime: 0.021 s
+[WAIT] 5.00 s | Blocked: True | Clear scans: 0/3
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.004 m | Runtime: 0.020 s
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.005 m | Runtime: 0.020 s
+[WAIT] 10.00 s | Blocked: True | Clear scans: 0/3
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.005 m | Runtime: 0.021 s
+[TRAFFIC] Event 2: forklift_2 -> (-2.75, 5.5) at 54.000 s
+[TRAFFIC] Acknowledged event 2 at 54.238 s
+[WAIT] Route clearance confirmed
+
+[FSM] NAVIGATE_TO_STATION | Mission time: 54.70 s | Loaded: True
+
+[FSM] NAVIGATE_TO_STATION | Mission time: 54.70 s | Loaded: True
+Delivery waypoint: (2.75, 5.5)
+Position: (2.776, 0.000) | Remaining: 5.500 m
+[LOCALIZATION] Map: (2.776, 0.000) | Odom offset: 0.023 m | Residual: 0.004 m | Runtime: 0.022 s
+Position: (2.766, 0.000) | Remaining: 5.500 m
+Position: (2.756, 0.000) | Remaining: 5.500 m
+Alignment complete
+[LOCALIZATION] Map: (2.756, 0.010) | Odom offset: 0.021 m | Residual: 0.005 m | Runtime: 0.023 s
+Position: (2.752, 0.043) | Remaining: 5.457 m
+Position: (2.731, 0.362) | Remaining: 5.138 m
+Position: (2.734, 0.704) | Remaining: 4.796 m
+[LOCALIZATION] Map: (2.734, 0.817) | Odom offset: 0.050 m | Residual: 0.005 m | Runtime: 0.021 s
+Position: (2.731, 1.072) | Remaining: 4.428 m
+Position: (2.726, 1.422) | Remaining: 4.078 m
+[LOCALIZATION] Map: (2.727, 1.657) | Odom offset: 0.095 m | Residual: 0.004 m | Runtime: 0.023 s
+Position: (2.729, 1.779) | Remaining: 3.721 m
+Position: (2.729, 2.112) | Remaining: 3.388 m
+Position: (2.729, 2.472) | Remaining: 3.028 m
+[LOCALIZATION] Map: (2.729, 2.489) | Odom offset: 0.144 m | Residual: 0.004 m | Runtime: 0.018 s
+Position: (2.729, 2.822) | Remaining: 2.678 m
+Position: (2.729, 3.162) | Remaining: 2.338 m
+[LOCALIZATION] Map: (2.730, 3.319) | Odom offset: 0.189 m | Residual: 0.004 m | Runtime: 0.019 s
+Position: (2.732, 3.512) | Remaining: 1.988 m
+Position: (2.732, 3.889) | Remaining: 1.611 m
+[LOCALIZATION] Map: (2.731, 4.169) | Odom offset: 0.237 m | Residual: 0.005 m | Runtime: 0.025 s
+Position: (2.732, 4.222) | Remaining: 1.278 m
+Position: (2.734, 4.589) | Remaining: 0.911 m
+Position: (2.736, 4.939) | Remaining: 0.561 m
+[LOCALIZATION] Map: (2.736, 5.009) | Odom offset: 0.282 m | Residual: 0.006 m | Runtime: 0.022 s
+Position: (2.748, 5.279) | Remaining: 0.221 m
+
+[FSM] UNLOAD | Mission time: 73.46 s | Loaded: True
+[LOCALIZATION] Map: (2.743, 5.529) | Odom offset: 0.311 m | Residual: 0.005 m | Runtime: 0.022 s
+[PAYLOAD] Releasing physical load
+[PAYLOAD] Gazebo reports: detached
+[LOCALIZATION] Map: (2.743, 5.529) | Odom offset: 0.311 m | Residual: 0.005 m | Runtime: 0.020 s
+[GAZEBO] remove: accepted
+[PAYLOAD] Unloading confirmed
+
+[FSM] COMPLETE | Mission time: 76.68 s | Loaded: False
+
+=======================================================
+MULTI-STATION DELIVERY RESULTS
+=======================================================
+Requested workstation: B
+Planned distance: 13.75 m
+Pickup error: 0.031 m
+Backup required: True
+Backup error: 0.036 m
+Delivery error: 0.007 m
+Loading wait: 2.00 s
+Unloading wait: 2.03 s
+Final position: (2.743, 5.529)
+Final heading: 89.55 deg
+Total simulation time: 76.89 s
+Final payload state: detached
+Final FSM state: COMPLETE
+RESULT: PASS
+
+LOCALIZATION STATISTICS
+Accepted scan matches: 257
+Rejected scan matches: 0
+Maximum odometry correction: 0.311 m
+Average matching runtime: 0.020 s
+Final map residual: 0.0055 m
+Final raw odometry: (2.433, 5.499)
+Final corrected position: (2.743, 5.529)
+
+MATCHED STRATEGY TRIAL RESULTS
+{
+  "scenario": "detour",
+  "strategy": "proposed",
+  "station": "B",
+  "mission_limit_s": 90.0,
+  "initial_wait_threshold_s": 5.0,
+  "outcome": "completed",
+  "delivery_success": true,
+  "controller_error": null,
+  "evaluation_error": null,
+  "monitoring_pass": true,
+  "mission_sim_s": 77.124,
+  "wait_s": 17.435999999999996,
+  "wait_count": 2,
+  "max_estimated_wait_displacement_m": 0.0071996400402563705,
+  "recovery_backups": 1,
+  "replans": 1,
+  "original_planned_m": 8.25,
+  "revised_planned_m": 13.75,
+  "estimated_pickup_error_m": 0.03103122265840419,
+  "estimated_delivery_error_m": 0.006898801548218738,
+  "actual_final_distance_to_station_m": 0.015427728283840099,
+  "final_ground_truth_xyz_rpy": [
+    2.74818,
+    5.51532,
+    5.7e-05,
+    0.0,
+    0.035881,
+    1.55816
+  ],
+  "final_corrected_pose": [
+    2.7531127799840736,
+    5.518952515663277,
+    1.5541481664264554
+  ],
+  "final_state": "COMPLETE",
+  "loaded": false,
+  "payload_state": "detached",
+  "accepted_scans": 258,
+  "rejected_scans": 0,
+  "contact_monitor": {
+    "monitored_topics": 8,
+    "received_messages": 0,
+    "contact_records": 0,
+    "ignored_records": 0,
+    "collision_events": 0,
+    "simulation_time": 93.788,
+    "monitor_errors": [],
+    "events": []
+  },
+  "scenario_valid": true,
+  "traffic_valid": true,
+  "traffic_records": [
+    {
+      "scheduled_s": 24.0,
+      "command_s": 24.032000000000004,
+      "model": "forklift_2",
+      "x_m": 2.75,
+      "y_m": 3.5,
+      "yaw_rad": 1.5707963267948966,
+      "acknowledged_s": 24.272
+    },
+    {
+      "scheduled_s": 54.0,
+      "command_s": 54.00000000000001,
+      "model": "forklift_2",
+      "x_m": -2.75,
+      "y_m": 5.5,
+      "yaw_rad": 0.0,
+      "acknowledged_s": 54.23800000000001
+    }
+  ],
+  "final_traffic_poses": {
+    "forklift_1": [
+      0.0,
+      4.5,
+      0.0,
+      0.0,
+      -0.0,
+      1.5708
+    ],
+    "forklift_2": [
+      -2.75,
+      5.5,
+      0.0,
+      0.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "both_blocked_observed": false,
+  "no_route_checks": 0,
+  "safe_hold_s": 0.0,
+  "detour_observed": true,
+  "detour_wait_s": 12.433999999999997,
+  "aisle_rule_independent_audit": "not yet performed"
+}
+DELIVERY SUCCESS: True
+TRIAL OUTCOME: completed
+Results saved: /home/cristian/ros2_ws/src/warehouse_robot/results/matched_final_f3oLWi/detour_proposed

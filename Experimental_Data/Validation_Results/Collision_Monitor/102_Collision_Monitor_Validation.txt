@@ -1,0 +1,60 @@
+[MONITOR] Subscribed: /evaluation/contacts/north_wall
+[MONITOR] Subscribed: /evaluation/contacts/south_wall
+[MONITOR] Subscribed: /evaluation/contacts/east_wall
+[MONITOR] Subscribed: /evaluation/contacts/west_wall
+[MONITOR] Subscribed: /evaluation/contacts/rack_1
+[MONITOR] Subscribed: /evaluation/contacts/rack_2
+[MONITOR] Subscribed: /evaluation/contacts/forklift_1
+[MONITOR] Subscribed: /evaluation/contacts/forklift_2
+
+Waiting for transport discovery...
+
+TEST 1: No-contact baseline
+Baseline collision events: 0
+BASELINE RESULT: PASS
+
+TEST 2: Controlled forklift collision
+[COLLISION] Event 1 | forklift_2 | Time: 34.968 s
+[TRAFFIC] Forklift moved to (0.55, 0.0)
+[TRAFFIC] Forklift moved to (-2.75, 0.0)
+
+TEST 3: Collision event grouping
+
+=======================================================
+COLLISION MONITOR VALIDATION RESULTS
+=======================================================
+{
+  "monitored_topics": 8,
+  "received_messages": 1361,
+  "contact_records": 2722,
+  "ignored_records": 0,
+  "collision_events": 1,
+  "simulation_time": 39.374,
+  "monitor_errors": [],
+  "events": [
+    {
+      "id": 1,
+      "obstacle": "forklift_2",
+      "start": 34.968,
+      "end": 37.688,
+      "records": 2722,
+      "max_depth": 0.058633610014511006,
+      "collision_pairs": [
+        [
+          "delivery_robot::base_link::collision",
+          "forklift_2::forklift_body::body_collision"
+        ],
+        [
+          "delivery_robot::front_caster::collision",
+          "forklift_2::forklift_body::body_collision"
+        ]
+      ],
+      "duration": 2.719999999999999
+    }
+  ]
+}
+
+BASELINE RESULT: PASS
+EVENT GROUPING RESULT: PASS
+MONITOR TEST RESULT: PASS
+Results saved: /home/cristian/ros2_ws/src/warehouse_robot/results/collision_monitor_results.json

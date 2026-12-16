@@ -1,0 +1,4 @@
+job_id,station,priority,arrival_time,start_time,finish_time,queue_wait,execution_time,turnaround_time,success,wait_count,wait_s,replans,recovery_backups,original_planned_m,revised_planned_m,estimated_delivery_error_m,mission_sim_s
+J02,B,2,0.0,0.0,70.68,0.0,70.68,70.68,True,2,10.616,1,1,8.25,13.75,0.04834189585330812,70.68
+J03,C,1,10.0,103.3,144.07,93.3,40.77,134.07,True,0,0.0,0,0,8.25,8.25,0.055172974516607215,40.76599999999999
+J01,A,3,0.0,157.37,209.89,157.37,52.52,209.89,True,0,0.0,0,0,11.0,11.0,0.05609829423905955,52.52399999999997

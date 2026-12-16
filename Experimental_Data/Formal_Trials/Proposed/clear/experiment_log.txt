@@ -1,0 +1,212 @@
+[MONITOR] Subscribed: /evaluation/contacts/north_wall
+[MONITOR] Subscribed: /evaluation/contacts/south_wall
+[MONITOR] Subscribed: /evaluation/contacts/east_wall
+[MONITOR] Subscribed: /evaluation/contacts/west_wall
+[MONITOR] Subscribed: /evaluation/contacts/rack_1
+[MONITOR] Subscribed: /evaluation/contacts/rack_2
+[MONITOR] Subscribed: /evaluation/contacts/forklift_1
+[MONITOR] Subscribed: /evaluation/contacts/forklift_2
+[SETUP] forklift_2 attempt 1: data: true 
+[SETUP] Verified forklift_2: (-2.750, 5.500), yaw=0.000
+[SETUP] forklift_1 attempt 1: data: true 
+[SETUP] Verified forklift_1: (2.750, 5.500), yaw=0.000
+[TRIAL] clear | proposed | limit 90 s
+[LOCALIZATION] Map: (0.010, -0.000) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.018 s
+
+[FSM] IDLE | Mission time: 0.00 s | Loaded: False
+[MISSION] Station A | Preferred route: [(0.0, 2.75), (0.0, 0.0), (-2.75, 0.0), (-2.75, 2.75)]
+
+[FSM] NAVIGATE_TO_PICKUP | Mission time: 0.19 s | Loaded: False
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 2.750 m | Blocked: False
+Position: (0.010, -0.000) | Remaining: 2.750 m
+Position: (-0.010, -0.000) | Remaining: 2.750 m
+[LOCALIZATION] Map: (-0.000, 0.010) | Odom offset: 0.010 m | Residual: 0.005 m | Runtime: 0.022 s
+Position: (-0.000, 0.010) | Remaining: 2.740 m
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 2.740 m | Blocked: False
+Alignment complete
+Position: (-0.000, 0.020) | Remaining: 2.730 m
+Position: (0.003, 0.292) | Remaining: 2.458 m
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 2.335 m | Blocked: False
+[LOCALIZATION] Map: (0.003, 0.520) | Odom offset: 0.010 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (0.003, 0.590) | Remaining: 2.160 m
+Position: (0.003, 0.905) | Remaining: 1.845 m
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 1.635 m | Blocked: False
+Position: (0.003, 1.202) | Remaining: 1.548 m
+[LOCALIZATION] Map: (0.002, 1.360) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.018 s
+Position: (0.002, 1.465) | Remaining: 1.285 m
+Position: (0.002, 1.780) | Remaining: 0.970 m
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 0.935 m | Blocked: False
+Position: (0.001, 2.060) | Remaining: 0.690 m
+[LOCALIZATION] Map: (0.001, 2.200) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.017 s
+Position: (0.001, 2.357) | Remaining: 0.393 m
+[BLOCKAGE] Synchronized scan | Obstacle: inf m | Goal: 0.238 m | Blocked: False
+Position: (0.001, 2.604) | Remaining: 0.146 m
+Position: (0.000, 2.688) | Remaining: 0.062 m
+
+[FSM] LOAD | Mission time: 11.45 s | Loaded: False
+[LOCALIZATION] Map: (0.000, 2.694) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.018 s
+[PAYLOAD] Creating physical load
+[LOCALIZATION] Map: (0.000, 2.694) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.025 s
+[GAZEBO] create: accepted
+[PAYLOAD] Gazebo reports: attached
+[PAYLOAD] Attachment confirmed
+
+[FSM] BACKUP | Mission time: 14.38 s | Loaded: True
+Position: (0.000, 2.694) | Remaining: 2.694 m | Heading: 90.22 deg
+Position: (0.001, 2.507) | Remaining: 2.507 m | Heading: 90.01 deg
+Position: (0.001, 2.295) | Remaining: 2.295 m | Heading: 89.95 deg
+[LOCALIZATION] Map: (0.001, 2.222) | Odom offset: 0.010 m | Residual: 0.004 m | Runtime: 0.017 s
+Position: (0.000, 2.072) | Remaining: 2.072 m | Heading: 89.95 deg
+Position: (0.000, 1.870) | Remaining: 1.870 m | Heading: 89.96 deg
+Position: (0.000, 1.657) | Remaining: 1.657 m | Heading: 89.98 deg
+[LOCALIZATION] Map: (0.000, 1.632) | Odom offset: 0.020 m | Residual: 0.004 m | Runtime: 0.021 s
+Position: (0.000, 1.457) | Remaining: 1.457 m | Heading: 89.99 deg
+Position: (0.000, 1.245) | Remaining: 1.245 m | Heading: 90.00 deg
+[LOCALIZATION] Map: (0.000, 1.032) | Odom offset: 0.020 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (0.000, 1.032) | Remaining: 1.032 m | Heading: 90.00 deg
+Position: (-0.000, 0.820) | Remaining: 0.820 m | Heading: 90.00 deg
+Position: (-0.000, 0.607) | Remaining: 0.607 m | Heading: 90.00 deg
+[LOCALIZATION] Map: (-0.000, 0.432) | Odom offset: 0.020 m | Residual: 0.005 m | Runtime: 0.021 s
+Position: (-0.000, 0.395) | Remaining: 0.395 m | Heading: 90.00 deg
+Position: (-0.000, 0.188) | Remaining: 0.188 m | Heading: 90.00 deg
+Position: (-0.000, 0.081) | Remaining: 0.081 m | Heading: 90.00 deg
+[LOCALIZATION] Map: (-0.000, 0.038) | Odom offset: 0.000 m | Residual: 0.005 m | Runtime: 0.021 s
+
+[FSM] NAVIGATE_TO_STATION | Mission time: 25.98 s | Loaded: True
+Delivery waypoint: (-2.75, 0.0)
+Position: (-0.000, 0.038) | Remaining: 2.750 m
+Position: (-0.000, 0.038) | Remaining: 2.750 m
+Position: (-0.000, 0.048) | Remaining: 2.750 m
+[LOCALIZATION] Map: (-0.000, 0.048) | Odom offset: 0.010 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (-0.000, 0.048) | Remaining: 2.750 m
+Alignment complete
+Position: (-0.230, 0.048) | Remaining: 2.521 m
+Position: (-0.527, 0.044) | Remaining: 2.223 m
+[LOCALIZATION] Map: (-0.692, 0.040) | Odom offset: 0.037 m | Residual: 0.005 m | Runtime: 0.023 s
+Position: (-0.797, 0.039) | Remaining: 1.953 m
+Position: (-1.095, 0.033) | Remaining: 1.656 m
+Position: (-1.392, 0.027) | Remaining: 1.358 m
+[LOCALIZATION] Map: (-1.542, 0.024) | Odom offset: 0.061 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (-1.672, 0.021) | Remaining: 1.078 m
+Position: (-1.970, 0.015) | Remaining: 0.781 m
+Position: (-2.277, 0.010) | Remaining: 0.473 m
+[LOCALIZATION] Map: (-2.372, 0.007) | Odom offset: 0.099 m | Residual: 0.005 m | Runtime: 0.024 s
+Position: (-2.534, 0.004) | Remaining: 0.216 m
+Position: (-2.670, 0.002) | Remaining: 0.080 m
+Delivery waypoint: (-2.75, 2.75)
+Position: (-2.694, 0.001) | Remaining: 2.749 m
+[LOCALIZATION] Map: (-2.694, 0.011) | Odom offset: 0.098 m | Residual: 0.005 m | Runtime: 0.020 s
+Position: (-2.694, 0.011) | Remaining: 2.739 m
+Position: (-2.694, 0.011) | Remaining: 2.739 m
+Alignment complete
+Position: (-2.684, 0.001) | Remaining: 2.749 m
+[LOCALIZATION] Map: (-2.691, 0.140) | Odom offset: 0.139 m | Residual: 0.005 m | Runtime: 0.020 s
+Position: (-2.695, 0.245) | Remaining: 2.506 m
+Position: (-2.701, 0.542) | Remaining: 2.208 m
+Position: (-2.707, 0.840) | Remaining: 1.911 m
+[LOCALIZATION] Map: (-2.709, 0.980) | Odom offset: 0.179 m | Residual: 0.005 m | Runtime: 0.019 s
+Position: (-2.712, 1.120) | Remaining: 1.631 m
+Position: (-2.716, 1.427) | Remaining: 1.323 m
+Position: (-2.722, 1.707) | Remaining: 1.043 m
+[LOCALIZATION] Map: (-2.726, 1.830) | Odom offset: 0.250 m | Residual: 0.005 m | Runtime: 0.018 s
+Position: (-2.729, 1.977) | Remaining: 0.773 m
+Position: (-2.736, 2.257) | Remaining: 0.493 m
+Position: (-2.741, 2.526) | Remaining: 0.224 m
+[LOCALIZATION] Map: (-2.743, 2.601) | Odom offset: 0.328 m | Residual: 0.004 m | Runtime: 0.018 s
+Position: (-2.745, 2.671) | Remaining: 0.080 m
+
+[FSM] UNLOAD | Mission time: 48.60 s | Loaded: True
+[LOCALIZATION] Map: (-2.746, 2.691) | Odom offset: 0.338 m | Residual: 0.005 m | Runtime: 0.019 s
+[PAYLOAD] Releasing physical load
+[PAYLOAD] Gazebo reports: detached
+[GAZEBO] remove: accepted
+[PAYLOAD] Unloading confirmed
+
+[FSM] COMPLETE | Mission time: 51.59 s | Loaded: False
+
+=======================================================
+MULTI-STATION DELIVERY RESULTS
+=======================================================
+Requested workstation: A
+Planned distance: 11.00 m
+Pickup error: 0.056 m
+Backup required: True
+Backup error: 0.058 m
+Delivery error: 0.049 m
+Loading wait: 2.01 s
+Unloading wait: 2.00 s
+Final position: (-2.746, 2.691)
+Final heading: 92.75 deg
+Total simulation time: 51.80 s
+Final payload state: detached
+Final FSM state: COMPLETE
+RESULT: PASS
+
+LOCALIZATION STATISTICS
+Accepted scan matches: 174
+Rejected scan matches: 0
+Maximum odometry correction: 0.338 m
+Average matching runtime: 0.020 s
+Final map residual: 0.0043 m
+Final raw odometry: (-3.071, 2.783)
+Final corrected position: (-2.746, 2.691)
+
+MATCHED STRATEGY TRIAL RESULTS
+{
+  "scenario": "clear",
+  "strategy": "proposed",
+  "station": "A",
+  "mission_limit_s": 90.0,
+  "initial_wait_threshold_s": 5.0,
+  "outcome": "completed",
+  "delivery_success": true,
+  "scenario_valid": true,
+  "controller_error": null,
+  "evaluation_error": null,
+  "monitoring_pass": true,
+  "mission_sim_s": 51.983999999999995,
+  "wait_s": 0.0,
+  "wait_count": 0,
+  "max_estimated_wait_displacement_m": 0.0,
+  "recovery_backups": 0,
+  "replans": 0,
+  "original_planned_m": 11.0,
+  "revised_planned_m": 11.0,
+  "estimated_pickup_error_m": 0.05602501152608451,
+  "estimated_delivery_error_m": 0.04880006293764875,
+  "actual_final_distance_to_station_m": 0.06552841368444694,
+  "final_ground_truth_xyz_rpy": [
+    -2.74641,
+    2.68457,
+    5.7e-05,
+    0.0,
+    0.035881,
+    1.61455
+  ],
+  "final_corrected_pose": [
+    -2.7461418870647294,
+    2.6913526865356534,
+    1.6188147171948488
+  ],
+  "final_state": "COMPLETE",
+  "loaded": false,
+  "payload_state": "detached",
+  "accepted_scans": 174,
+  "rejected_scans": 0,
+  "contact_monitor": {
+    "monitored_topics": 8,
+    "received_messages": 0,
+    "contact_records": 0,
+    "ignored_records": 0,
+    "collision_events": 0,
+    "simulation_time": 65.754,
+    "monitor_errors": [],
+    "events": []
+  },
+  "traffic_updates": 0,
+  "traffic_records": [],
+  "aisle_rule_independent_audit": "not yet performed"
+}
+DELIVERY SUCCESS: True
+TRIAL OUTCOME: completed
+Results saved: /home/cristian/ros2_ws/src/warehouse_robot/results/matched_next_HNgE4F/clear_proposed
